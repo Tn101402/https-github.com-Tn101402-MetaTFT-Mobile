@@ -1,0 +1,8 @@
+{
+  "name": "Remix: MetaTFT",
+  "description": "Explore S-tier team comps, item recipes, unit statistics, augments, build guides, interactive team builder, and a custom-coached Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
